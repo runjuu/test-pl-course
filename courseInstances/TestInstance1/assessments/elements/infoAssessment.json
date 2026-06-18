@@ -1,0 +1,31 @@
+{
+  "uuid": "3576378f-4c89-42ef-8ec1-1804a9ee0b9e",
+  "type": "Homework",
+  "title": "PrairieLearn Element Demos",
+  "set": "MAIN",
+  "number": "1",
+  "allowAccess": [],
+  "zones": [
+    {
+      "title": "Input Elements",
+      "questions": [
+        { "id": "multipleChoice", "points": 1 },
+        { "id": "checkbox", "points": 1 },
+        { "id": "dropdown", "points": 1 },
+        { "id": "orderBlocks", "points": 1 },
+        { "id": "matching", "points": 1 },
+        { "id": "numberInput", "points": 1 },
+        { "id": "integerInput", "points": 1 },
+        { "id": "stringInput", "points": 1 },
+        { "id": "symbolicInput", "points": 1 },
+        { "id": "unitsInput", "points": 1 },
+        { "id": "matrixComponentInput", "points": 1 },
+        { "id": "matrixInput", "points": 1 },
+        { "id": "bigOInput", "points": 1 },
+        { "id": "richTextEditor", "points": 1 },
+        { "id": "fileEditor", "points": 1 },
+        { "id": "fileUpload", "points": 1 }
+      ]
+    }
+  ]
+}

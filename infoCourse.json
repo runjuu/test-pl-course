@@ -23,7 +23,13 @@
 			"description": "Topic"
 		}
 	],
-	"tags": [],
+	"tags": [
+		{
+			"name": "element-demo",
+			"color": "blue1",
+			"description": "Example questions demonstrating a single PrairieLearn input element"
+		}
+	],
 	"options": {
 		"useNewQuestionRenderer": true
 	}
